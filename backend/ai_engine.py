@@ -24,11 +24,11 @@ AMAN_PROFILE = {
             "company": "Druidot Consulting Pvt. Ltd.",
             "period": "Jan 2026 – Present (1 Year | Currently Working | Chennai - Remote)",
             "highlights": [
-                "Developed Python-based AI and backend applications using Flask and FastAPI, integrating RESTful APIs and data-processing workflows.",
-                "Worked on NLP-based text processing and analysis for AI-oriented application workflows.",
-                "Integrated Generative AI and LLM-based capabilities through AI API integrations and prompt-driven workflows.",
-                "Built and optimized REST APIs, backend services, automation, testing, and debugging.",
-                "Performed data validation and processing with MySQL and MongoDB, supporting reliable AI and backend workflows."
+                "Engineered production Python backend services using FastAPI and Flask, designing modular RESTful APIs with Pydantic schema validation.",
+                "Built NLP text-processing, sentiment analysis, and TF-IDF extraction pipelines for automated classification and scoring.",
+                "Integrated Generative AI, LLMs, and RAG capabilities via Hugging Face and AI APIs with structured prompt engineering.",
+                "Managed MySQL and MongoDB data persistence, query optimization, and schema validation.",
+                "Automated API testing, debugging, and CI/CD pipelines using Postman, GitHub Actions, Docker, and Git."
             ]
         }
     ],
@@ -327,9 +327,9 @@ def chat_with_aman_ai(user_query: str) -> str:
         return (
             "💼 **Aman Varma's Experience**:\n\n"
             "**Python Developer** @ *Druidot Consulting Pvt. Ltd.* (Jan 2026 – Present · 1 Year | Currently Working, Chennai - Remote)\n\n"
-            "• Built Python AI & backend applications using **Flask** & **FastAPI** with RESTful API integration.\n"
-            "• Developed **NLP text processing** and Generative AI/LLM prompt-driven application workflows.\n"
-            "• Designed and optimized REST APIs, automated testing, data validation, and database operations with **MySQL** and **MongoDB**."
+            "• Engineered production Python backend services using **FastAPI** & **Flask** with modular RESTful APIs.\n"
+            "• Built **NLP, TF-IDF, Generative AI, and RAG** pipelines via Hugging Face & LLM APIs.\n"
+            "• Managed **MySQL & MongoDB** persistence, **Postman** API testing, **GitHub Actions CI/CD**, and **Docker** deployments."
         )
 
     if any(k in q for k in ["project", "nlpcrm", "contentdesk", "trainiq", "warehouse", "skill", "voice", "apps", "build"]):
