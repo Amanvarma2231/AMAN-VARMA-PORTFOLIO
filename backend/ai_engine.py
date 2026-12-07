@@ -99,11 +99,11 @@ AMAN_PROFILE = {
 
     "skills": {
         "Languages": ["Python", "Java", "JavaScript", "C++", "SQL", "HTML5"],
-        "AI & ML": ["Artificial Intelligence", "Machine Learning", "NLP", "Generative AI", "Prompt Engineering", "LLMs"],
-        "Backend": ["FastAPI", "Flask", "Django", "RESTful APIs", "Web Services"],
+        "AI & ML": ["Artificial Intelligence", "Machine Learning", "Scikit-learn", "Hugging Face", "RAG", "NLP", "Generative AI", "Prompt Engineering", "LLMs"],
+        "Backend": ["React.js", "FastAPI", "Flask", "Django", "RESTful APIs", "Web Services"],
         "API & Auth": ["REST API Design", "OpenAPI", "JWT", "HTTP", "Webhooks", "Rate Limiting"],
         "Databases": ["MySQL", "MongoDB", "SQLite", "CRUD Operations"],
-        "DevOps & Tools": ["Git", "GitHub", "Docker", "CI/CD", "GitHub Actions", "Manual Testing", "Debugging"]
+        "DevOps & Tools": ["AWS (EC2, S3)", "Docker", "Postman", "Git", "GitHub", "GitLab", "CI/CD", "GitHub Actions", "Manual Testing", "Debugging"]
     },
     "publications": [
         "Presented 'Adaptive Residual-Energy Threshold LEACH for Performance & Energy Efficiency' at NGAISL-2026, HRIT University (Apr 2026)."
