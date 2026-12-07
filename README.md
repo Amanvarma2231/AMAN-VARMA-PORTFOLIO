@@ -5,7 +5,7 @@
 ![Aman Varma Portfolio Banner](frontend/images/profile_professional.jpg)
 
 ### **Aman Varma**
-**Python & AI Backend Engineer | Python Developer @ Druidot Consulting Pvt. Ltd. (1 Year Experience)**
+**Python & AI Backend Engineer | Python Developer @ Druidot Consulting Pvt. Ltd. (1 Year Experience – Currently Working)**
 *B.Tech in Computer Science & Engineering (AKTU, CGPA: 7.12)*
 
 [🌐 Live Portfolio Site](http://127.0.0.1:8000) • [📄 Download Resume](http://127.0.0.1:8000/api/download-resume) • [💼 LinkedIn Profile](https://www.linkedin.com/in/aman-v-697771345) • [✉️ Email Aman](mailto:amangurauli@gmail.com)
@@ -179,7 +179,7 @@ This project is configured for one-click deployment on **Render**:
 ## 👨‍💻 About Aman Varma
 
 - 🎓 **Education**: B.Tech in Computer Science & Engineering (AKTU) | CGPA: 7.12
-- 💼 **Experience**: 1 Year — Python Developer @ Druidot Consulting Pvt. Ltd.
+- 💼 **Experience**: 1 Year (Currently Working) — Python Developer @ Druidot Consulting Pvt. Ltd.
 - 📍 **Location**: Ghaziabad, Uttar Pradesh, India
 - 📧 **Email**: [amangurauli@gmail.com](mailto:amangurauli@gmail.com)
 - 🌐 **GitHub**: [github.com/Amanvarma2231](https://github.com/Amanvarma2231)

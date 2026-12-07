@@ -22,7 +22,7 @@ AMAN_PROFILE = {
         {
             "role": "Python Developer",
             "company": "Druidot Consulting Pvt. Ltd.",
-            "period": "1 Year (2025 – Present | Remote)",
+            "period": "1 Year – Present (Currently Working | Remote)",
             "highlights": [
                 "Developed Python-based AI and backend applications using Flask and FastAPI, integrating RESTful APIs and data-processing workflows.",
                 "Worked on NLP-based text processing and analysis for AI-oriented application workflows.",
@@ -317,7 +317,7 @@ def chat_with_aman_ai(user_query: str) -> str:
         return (
             "👋 **Hello! I'm Aman Varma's AI Assistant.**\n\n"
             "Aman Varma is a **Python Backend, Generative AI & NLP Engineer** (B.Tech CSE from NITRA Technical Campus, AKTU).\n\n"
-            "• **Current Role**: Python Developer at Druidot Consulting Pvt. Ltd. (1 Year Experience).\n"
+            "• **Current Role**: Python Developer at Druidot Consulting Pvt. Ltd. (1 Year Experience – Currently Working).\n"
             "• **Core Expertise**: Python (FastAPI, Flask), REST APIs, Generative AI, NLP, LLM prompt engineering, MySQL, MongoDB, Docker, CI/CD.\n"
             "• **Featured Projects**: `NLPCRM` (25+ API endpoints AI CRM) & `ContentDesk` (AI Content & SEO Platform).\n\n"
             "How can I help you learn more about Aman's work or schedule an interview?"
@@ -326,7 +326,7 @@ def chat_with_aman_ai(user_query: str) -> str:
     if any(k in q for k in ["experience", "work", "job", "intern", "druidot"]):
         return (
             "💼 **Aman Varma's Experience**:\n\n"
-            "**Python Developer** @ *Druidot Consulting Pvt. Ltd.* (1 Year Experience, Remote)\n\n"
+            "**Python Developer** @ *Druidot Consulting Pvt. Ltd.* (1 Year Experience – Currently Working, Remote)\n\n"
             "• Built Python AI & backend applications using **Flask** & **FastAPI** with RESTful API integration.\n"
             "• Developed **NLP text processing** and Generative AI/LLM prompt-driven application workflows.\n"
             "• Designed and optimized REST APIs, automated testing, data validation, and database operations with **MySQL** and **MongoDB**."
