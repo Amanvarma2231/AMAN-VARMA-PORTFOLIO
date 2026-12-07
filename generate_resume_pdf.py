@@ -127,7 +127,7 @@ def build_pdf():
     add_section_header("EXPERIENCE")
     exp_table = Table([[
         Paragraph("<b>Python Developer</b><br/><i>Druidot Consulting Pvt. Ltd.</i>", body_text),
-        Paragraph("1 Year – Present (Currently Working)<br/><i>Remote</i>", ParagraphStyle('R2', parent=body_text, alignment=TA_RIGHT))
+        Paragraph("Jan 2026 – Present (Currently Working)<br/><i>Chennai (Remote)</i>", ParagraphStyle('R2', parent=body_text, alignment=TA_RIGHT))
     ]], colWidths=[360, 180])
     exp_table.setStyle(TableStyle([
         ('VALIGN', (0,0), (-1,-1), 'TOP'),
