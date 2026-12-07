@@ -31,7 +31,7 @@ const ENDPOINTS_DATA = {
         "sample_body": JSON.stringify({
             "name": "Aman Varma",
             "email": "amangurauli@gmail.com",
-            "company": "Druidot Consulting",
+            "company": "Druidot Consulting Pvt. Ltd.",
             "phone": "+91-6306572504",
             "tags": ["Python", "FastAPI", "GenAI"]
         }, null, 2),
@@ -43,7 +43,7 @@ const ENDPOINTS_DATA = {
             "data": {
                 "name": "Aman Varma",
                 "email": "amangurauli@gmail.com",
-                "company": "Druidot Consulting",
+                "company": "Druidot Consulting Pvt. Ltd.",
                 "status": "New Lead"
             }
         }

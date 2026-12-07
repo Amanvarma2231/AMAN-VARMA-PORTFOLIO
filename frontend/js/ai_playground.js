@@ -325,12 +325,19 @@ function initRAGChatbot() {
 /* Helper Markdown Formatter */
 function formatMarkdown(text) {
     if (!text) return '';
-    let formatted = text
-        .replace(/### (.*?)\n/g, '<h3>$1</h3>')
-        .replace(/## (.*?)\n/g, '<h4>$1</h4>')
+    // Escape raw HTML first for safety
+    const escaped = text
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    let formatted = escaped
+        .replace(/### (.*?)(?:\n|$)/g, '<h3 style="margin:0.4rem 0; font-size:1.05rem; color:#fff;">$1</h3>')
+        .replace(/## (.*?)(?:\n|$)/g, '<h4 style="margin:0.35rem 0; font-size:0.98rem; color:var(--primary-cyan);">$1</h4>')
+        .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" style="color:var(--primary-cyan); text-decoration:underline;">$1</a>')
         .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
         .replace(/\*(.*?)\*/g, '<em>$1</em>')
         .replace(/`([^`]+)`/g, '<code class="code-font" style="background:rgba(255,255,255,0.08); padding:0.1rem 0.4rem; border-radius:4px; color:var(--primary-cyan);">$1</code>')
-        .replace(/\n\n/g, '<br><br>');
+        .replace(/\n\n/g, '<br><br>')
+        .replace(/\n/g, '<br>');
     return formatted;
 }

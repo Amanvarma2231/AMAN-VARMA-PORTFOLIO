@@ -82,7 +82,7 @@ def build_pdf():
     # 2. PROFESSIONAL SUMMARY
     add_section_header("PROFESSIONAL SUMMARY")
     summary_txt = (
-        "B.Tech Computer Science & Engineering graduate with 6+ Month hands-on experience developing RESTful APIs, backend "
+        "B.Tech Computer Science & Engineering graduate with 1 year of hands-on experience developing RESTful APIs, backend "
         "services, database-driven applications, automated testing workflows, and CI/CD pipelines in agile sprint environments. "
         "Skilled in Python, Java, JavaScript, FastAPI, Flask, SQL/NoSQL databases, API specifications, API testing, code review, "
         "automation, and Git. Experienced in developing customer-facing web applications, integrating backend services, validating "
@@ -126,8 +126,8 @@ def build_pdf():
     # 5. EXPERIENCE
     add_section_header("EXPERIENCE")
     exp_table = Table([[
-        Paragraph("<b>Python Developer Intern</b><br/><i>Druidot Consulting (OPC) Pvt. Ltd.</i>", body_text),
-        Paragraph("Feb 2026 – Present<br/><i>Remote</i>", ParagraphStyle('R2', parent=body_text, alignment=TA_RIGHT))
+        Paragraph("<b>Python Developer</b><br/><i>Druidot Consulting Pvt. Ltd.</i>", body_text),
+        Paragraph("1 Year Experience<br/><i>Remote</i>", ParagraphStyle('R2', parent=body_text, alignment=TA_RIGHT))
     ]], colWidths=[360, 180])
     exp_table.setStyle(TableStyle([
         ('VALIGN', (0,0), (-1,-1), 'TOP'),

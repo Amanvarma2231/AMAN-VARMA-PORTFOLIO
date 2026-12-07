@@ -51,7 +51,7 @@ function ReactAIStudio() {
     const [activeTab, setActiveTab] = useState('nlp');
 
     // NLP Tool State
-    const [nlpText, setNlpText] = useState("FastAPI combined with Generative AI and NLP workflows delivers exceptional microservices. Aman Varma engineered 25+ RESTful endpoints at Druidot Consulting to streamline AI data pipelines.");
+    const [nlpText, setNlpText] = useState("FastAPI combined with Generative AI and NLP workflows delivers exceptional microservices. Aman Varma engineered 25+ RESTful endpoints at Druidot Consulting Pvt. Ltd. to streamline AI data pipelines.");
     const [nlpLoading, setNlpLoading] = useState(false);
     const [nlpResult, setNlpResult] = useState(null);
 
@@ -65,7 +65,7 @@ function ReactAIStudio() {
     // Chatbot State
     const [chatInput, setChatInput] = useState("");
     const [messages, setMessages] = useState([
-        { sender: 'bot', text: "👋 Hi! I'm Aman Varma's React AI Assistant. Ask me anything about Aman's experience at Druidot Consulting, B.Tech CSE degree, Python/FastAPI skills, or NLPCRM & ContentDesk projects!" }
+        { sender: 'bot', text: "👋 Hi! I'm Aman Varma's React AI Assistant. Ask me anything about Aman's 1 year experience at Druidot Consulting Pvt. Ltd., B.Tech CSE degree, Python/FastAPI skills, or NLPCRM & ContentDesk projects!" }
     ]);
     const [chatLoading, setChatLoading] = useState(false);
     const chatEndRef = useRef(null);
@@ -185,7 +185,7 @@ function ReactAIStudio() {
                                 <textarea className="form-control" rows="6" value={nlpText} onChange={(e) => setNlpText(e.target.value)}></textarea>
                                 <div className="preset-buttons">
                                     <span className="preset-label">Presets:</span>
-                                    <button className="btn-preset" onClick={() => setNlpText("FastAPI combined with Generative AI and NLP workflows delivers exceptional microservices. Aman Varma engineered 25+ RESTful endpoints at Druidot Consulting.")}>Tech Article</button>
+                                    <button className="btn-preset" onClick={() => setNlpText("FastAPI combined with Generative AI and NLP workflows delivers exceptional microservices. Aman Varma engineered 25+ RESTful endpoints at Druidot Consulting Pvt. Ltd.")}>Tech Article</button>
                                     <button className="btn-preset" onClick={() => setNlpText("Great experience working with the AI CRM platform! The NLP intent classification and REST API response times are remarkably fast.")}>Feedback</button>
                                     <button className="btn-preset" onClick={() => setNlpText("")}>Clear</button>
                                 </div>
@@ -298,7 +298,7 @@ function ReactAIStudio() {
 
                             <div className="chat-chips">
                                 <button className="chip-btn" onClick={() => handleSendChat("Tell me about Aman's background")}>Summary</button>
-                                <button className="chip-btn" onClick={() => handleSendChat("What experience does Aman have at Druidot Consulting?")}>Experience</button>
+                                <button className="chip-btn" onClick={() => handleSendChat("What experience does Aman have at Druidot Consulting Pvt. Ltd.?")}>Experience</button>
                                 <button className="chip-btn" onClick={() => handleSendChat("What live projects has Aman deployed?")}>Projects</button>
                                 <button className="chip-btn" onClick={() => handleSendChat("What is Aman's tech stack?")}>Skills</button>
                             </div>

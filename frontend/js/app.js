@@ -16,26 +16,40 @@ document.addEventListener('DOMContentLoaded', () => {
 function initResumeModal() {
     const overlay = document.getElementById('resume-modal-overlay');
     const btnClose = document.getElementById('btn-close-resume-modal');
+    const iframe = document.getElementById('resume-pdf-iframe');
     const openBtns = document.querySelectorAll('#btn-open-resume-modal, #btn-hero-view-resume, .btn-view-resume-trigger, .btn-view-resume, [data-action="view-resume"]');
 
     if (!overlay) return;
 
+    const closeModal = () => {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+    };
+
     openBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
+            if (iframe && !iframe.getAttribute('src') && iframe.dataset.src) {
+                iframe.setAttribute('src', iframe.dataset.src);
+            }
             overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
         });
     });
 
     if (btnClose) {
-        btnClose.addEventListener('click', () => {
-            overlay.classList.remove('active');
-        });
+        btnClose.addEventListener('click', closeModal);
     }
 
     overlay.addEventListener('click', (e) => {
         if (e.target === overlay) {
-            overlay.classList.remove('active');
+            closeModal();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && overlay.classList.contains('active')) {
+            closeModal();
         }
     });
 }
@@ -49,6 +63,11 @@ function initCertModal() {
     const btnCloseCert = document.getElementById('btn-close-cert-modal');
 
     if (!certOverlay) return;
+
+    const closeCertModal = () => {
+        certOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+    };
 
     const certCards = document.querySelectorAll('.cert-card, .btn-view-cert');
     certCards.forEach(card => {
@@ -65,19 +84,24 @@ function initCertModal() {
                 if (certModalTitle) certModalTitle.innerHTML = `<i class="fa-solid fa-award text-yellow"></i> ${titleEl ? titleEl.textContent : 'Certificate View'}`;
                 if (certModalCaption) certModalCaption.textContent = issuerEl ? issuerEl.textContent : 'Official Issued Certificate';
                 certOverlay.classList.add('active');
+                document.body.style.overflow = 'hidden';
             }
         });
     });
 
     if (btnCloseCert) {
-        btnCloseCert.addEventListener('click', () => {
-            certOverlay.classList.remove('active');
-        });
+        btnCloseCert.addEventListener('click', closeCertModal);
     }
 
     certOverlay.addEventListener('click', (e) => {
         if (e.target === certOverlay) {
-            certOverlay.classList.remove('active');
+            closeCertModal();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && certOverlay.classList.contains('active')) {
+            closeCertModal();
         }
     });
 }
