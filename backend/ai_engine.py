@@ -24,10 +24,10 @@ AMAN_PROFILE = {
             "company": "Druidot Consulting Private Limited",
             "period": "Jan 2026 – Present (1 Year | Currently Working | Remote – Chennai)",
             "highlights": [
-                "Engineered 15+ RESTful APIs and microservices in Python and Flask/FastAPI for production workflows.",
-                "Integrated GenAI, Agentic AI, and NLP pipelines, cutting manual text-processing effort by ~40%.",
+                "Engineered 15+ RESTful APIs and microservices in Python and Flask for production workflows.",
+                "Built Agentic AI & RAG inference pipelines with tool calling, cutting manual processing by ~40%.",
                 "Optimized SQL/NoSQL queries and validation, reducing API latency by ~25–30%.",
-                "Automated 30+ Postman API tests and CI/CD pipelines via GitHub Actions, Docker, Vercel, and Render."
+                "Automated 30+ Postman API tests and CI/CD pipelines via GitHub Actions, Vercel, and Render."
             ]
         }
     ],
@@ -36,11 +36,11 @@ AMAN_PROFILE = {
             "name": "NLPCRM – AI CRM Platform",
             "repo": "https://github.com/Amanvarma2231/NLPCRM",
             "live": "https://nlpcrm-1.onrender.com/",
-            "tech": ["Python", "Flask", "NLP", "Hugging Face", "Qwen 2.5 LLM", "MongoDB", "SQLite", "Docker"],
+            "tech": ["Python", "Flask", "Agentic AI", "LangChain", "RAG", "Qwen 2.5 LLM", "MongoDB", "Docker"],
             "highlights": [
-                "Architected an AI CRM backend with 12+ RESTful APIs in Python & Flask for automated lead routing.",
-                "Integrated Qwen 2.5 LLM via prompt engineering, cutting lead extraction time by ~70%.",
-                "Built an NLP query assistant and sentiment scoring engine with ~85%+ intent accuracy, containerized with Docker (~60% setup reduction)."
+                "Built an AI CRM backend with 12+ RESTful APIs in Python & Flask for automated lead routing.",
+                "Integrated Agentic AI workflows & Qwen 2.5 LLM, cutting lead extraction time by ~70%.",
+                "Engineered a RAG-based NLP assistant & intent-scoring engine with ~85%+ accuracy, containerized with Docker & MongoDB (~60% setup reduction)."
             ]
         },
         {
@@ -326,7 +326,7 @@ def chat_with_aman_ai(user_query: str) -> str:
             "💼 **Aman Varma's Experience**:\n\n"
             "**Python Developer Intern** @ *Druidot Consulting Private Limited* (Jan 2026 – Present · 1 Year | Currently Working, Remote – Chennai)\n\n"
             "• Engineered **15+ RESTful APIs and microservices** in **Python** and **Flask/FastAPI**.\n"
-            "• Integrated **GenAI, Agentic AI, and NLP pipelines**, cutting manual text-processing effort by **~40%**.\n"
+            "• Built **Agentic AI & RAG inference pipelines** with **tool calling**, cutting manual processing by **~40%**.\n"
             "• Optimized **SQL/NoSQL queries**, reducing API latency by **~25–30%**, and automated **30+ Postman tests** & CI/CD via GitHub Actions, Vercel, and Render."
         )
 
@@ -336,7 +336,7 @@ def chat_with_aman_ai(user_query: str) -> str:
             "1. **NLPCRM (AI CRM Platform)**:\n"
             "   - Live App: [nlpcrm-1.onrender.com](https://nlpcrm-1.onrender.com/)\n"
             "   - Source Code: [GitHub NLPCRM](https://github.com/Amanvarma2231/NLPCRM)\n"
-            "   - Features: 12+ RESTful APIs in Python/Flask, Qwen 2.5 LLM (~70% faster extraction), ~85%+ NLP intent accuracy, Docker.\n\n"
+            "   - Features: 12+ RESTful APIs in Python/Flask, Agentic AI + LangChain + Qwen 2.5 LLM (~70% faster extraction), RAG NLP assistant (~85%+ accuracy), Docker.\n\n"
             "2. **Skill Development Platform**:\n"
             "   - Live App: [skill-development-eosin.vercel.app](https://skill-development-eosin.vercel.app/)\n"
             "   - Source Code: [GitHub Skill Development](https://github.com/Amanvarma2231/skill-development)\n"

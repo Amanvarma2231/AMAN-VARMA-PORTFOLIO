@@ -119,6 +119,9 @@
                     <button class="btn btn-primary btn-glow btn-view-resume" id="btn-hero-view-resume">
                         <i class="fa-solid fa-file-pdf"></i> View Resume
                     </button>
+                    <a href="/api/download-resume?v=202612172210" download="Aman_Varma_Resume.pdf" class="btn btn-outline" title="Download Official Resume PDF">
+                        <i class="fa-solid fa-download text-cyan"></i> Download PDF
+                    </a>
                     <a href="#projects" class="btn btn-secondary">
                         <i class="fa-solid fa-diagram-project text-purple"></i> My Projects
                     </a>
@@ -297,10 +300,10 @@
                     <div class="category-icon"><i class="fa-solid fa-robot text-purple"></i></div>
                     <h3>AI, GenAI &amp; Agentic AI</h3>
                     <div class="skill-pills">
-                        <span class="skill-pill">Agentic AI Systems</span>
-                        <span class="skill-pill">Multi-Agent Workflows</span>
-                        <span class="skill-pill">Autonomous Tool Calling</span>
+                        <span class="skill-pill">Agentic AI</span>
+                        <span class="skill-pill">AI Agents</span>
                         <span class="skill-pill">LangChain &amp; LangGraph</span>
+                        <span class="skill-pill">Tool Calling</span>
                         <span class="skill-pill">RAG Architectures</span>
                         <span class="skill-pill">Generative AI &amp; LLMs</span>
                         <span class="skill-pill">Prompt Engineering</span>
@@ -365,9 +368,9 @@
                     </div>
                     <ul class="timeline-list">
                         <li>Engineered <strong>15+ RESTful APIs and microservices</strong> in <strong>Python</strong> and <strong>Flask / FastAPI</strong> for production workflows.</li>
-                        <li>Integrated <strong>Generative AI, Agentic AI, and NLP pipelines</strong>, cutting manual text-processing effort by <strong>~40%</strong>.</li>
-                        <li>Optimized <strong>SQL/NoSQL queries</strong> (MySQL, MongoDB) and payload validation, reducing API latency by <strong>~25–30%</strong>.</li>
-                        <li>Automated <strong>30+ Postman API tests</strong> and <strong>CI/CD pipelines</strong> via GitHub Actions, Docker, Vercel, and Render.</li>
+                        <li>Built <strong>Agentic AI &amp; RAG inference pipelines</strong> with <strong>tool calling</strong>, cutting manual processing by <strong>~40%</strong>.</li>
+                        <li>Optimized <strong>SQL/NoSQL queries</strong> (MySQL, MongoDB) and validation, reducing API latency by <strong>~25–30%</strong>.</li>
+                        <li>Automated <strong>30+ Postman API tests</strong> and <strong>CI/CD pipelines</strong> via GitHub Actions, Vercel, and Render.</li>
                     </ul>
                 </div>
             </div>
@@ -402,22 +405,23 @@
                             <a href="https://github.com/Amanvarma2231/NLPCRM" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
-                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> LLM + Agentic NLP Engine</span>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Agentic AI + LangChain + RAG</span>
                     <h3 class="project-title">NLPCRM – AI CRM Platform</h3>
                     <div class="project-ai-callout">
-                        <strong>AI Architecture:</strong> Integrated <b>Qwen 2.5 LLM (Hugging Face)</b> &amp; a natural-language CRM assistant for automated lead extraction (<b>~70% faster</b>) and intent scoring (<b>~85%+ accuracy</b>).
+                        <strong>AI Architecture:</strong> Integrated <b>Agentic AI workflows, LangChain &amp; Qwen 2.5 LLM</b> with a <b>RAG-based NLP assistant</b> for lead extraction (<b>~70% faster</b>) and intent scoring (<b>~85%+ accuracy</b>).
                     </div>
                     <ul class="project-highlights">
-                        <li><i class="fa-solid fa-check text-cyan"></i> Architected 12+ RESTful APIs in Python &amp; Flask for automated lead routing &amp; email ingestion.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Built NLP sentiment analysis &amp; priority scoring to qualify incoming customer interactions.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Containerized with Docker, MongoDB &amp; SQLite, cutting deployment setup time by ~60%.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Built an AI CRM backend with 12+ RESTful APIs in Python &amp; Flask for automated lead routing.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Engineered a RAG-based NLP assistant &amp; intent-scoring engine with ~85%+ accuracy.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Containerized microservices with Docker &amp; MongoDB, reducing setup time by ~60%.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
                         <span>Flask</span>
+                        <span>Agentic AI</span>
+                        <span>LangChain</span>
+                        <span>RAG</span>
                         <span>Qwen 2.5 LLM</span>
-                        <span>Hugging Face</span>
-                        <span>NLP</span>
                         <span>MongoDB</span>
                         <span>Docker</span>
                     </div>
@@ -1001,104 +1005,13 @@
             <div class="modal-header">
                 <h3 style="color:#fff; font-size:1.1rem;"><i class="fa-solid fa-file-pdf text-cyan"></i> Aman Varma - Official Resume</h3>
                 <div style="display:flex; gap:0.5rem;">
-                    <a href="/api/download-resume" download class="btn btn-primary btn-sm"><i class="fa-solid fa-download"></i> Download PDF</a>
+                    <a href="/api/download-resume?v=202612172210" download="Aman_Varma_Resume.pdf" class="btn btn-primary btn-sm"><i class="fa-solid fa-download"></i> Download PDF</a>
                     <button class="btn btn-outline btn-sm" id="btn-close-resume-modal"><i class="fa-solid fa-xmark"></i> Close</button>
                 </div>
             </div>
-            <div class="modal-body" style="background:#0f172a;">
-                <!-- HTML Structured Sheet for 100% Guaranteed Visibility across all browsers -->
-                <div style="background:#ffffff; color:#0f172a; padding:2rem; border-radius:8px; width:100%; max-width:820px; box-shadow:0 10px 30px rgba(0,0,0,0.5); font-family:'Helvetica Neue', Arial, sans-serif;">
-                    <div style="display:flex; justify-content:space-between; border-bottom:2px solid #1d4ed8; padding-bottom:0.75rem; margin-bottom:1rem;">
-                        <div>
-                            <h2 style="font-size:22px; margin:0; font-weight:800; color:#000;">Aman Varma</h2>
-                            <p style="margin:4px 0 0 0; color:#1d4ed8; font-weight:600; font-size:13px;">
-                                <a href="http://127.0.0.1:8000" style="color:#1d4ed8;">Portfolio</a> | 
-                                <a href="https://www.linkedin.com/in/aman-v-697771345" target="_blank" style="color:#1d4ed8;">LinkedIn</a> | 
-                                <a href="https://github.com/Amanvarma2231" target="_blank" style="color:#1d4ed8;">GitHub</a>
-                            </p>
-                        </div>
-                        <div style="text-align:right; font-size:12px; line-height:1.4; color:#334155;">
-                            <b>Noida, UP, India</b><br/>
-                            Mobile: +91-6306572504<br/>
-                            Email: amangurauli@gmail.com
-                        </div>
-                    </div>
-
-                    <div style="margin-bottom:1rem;">
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">PROFESSIONAL SUMMARY</h4>
-                        <p style="font-size:12px; line-height:1.5; color:#334155; margin:0;">
-                            Full Stack &amp; Python AI/Backend Developer experienced in building scalable RESTful APIs, microservices, Agentic AI, GenAI/NLP pipelines, and cloud infrastructure. B.Tech CSE graduate proficient in Linux, TCP/IP, DNS, AWS, Docker, CI/CD, and automated root-cause diagnostics.
-                        </p>
-                    </div>
-
-                    <div style="margin-bottom:1rem;">
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">TECHNICAL SKILLS</h4>
-                        <table style="width:100%; font-size:12px; line-height:1.4; border-collapse:collapse;">
-                            <tr><td style="width:140px; vertical-align:top;"><b>Languages</b></td><td style="width:15px;">:</td><td>Python, JavaScript (ES6+), C++, SQL, Bash, HTML5, CSS3</td></tr>
-                            <tr><td style="vertical-align:top;"><b>Frameworks &amp; APIs</b></td><td>:</td><td>FastAPI, Flask, React.js, RESTful APIs, Microservices, JWT</td></tr>
-                            <tr><td style="vertical-align:top;"><b>AI, GenAI &amp; Agentic AI</b></td><td>:</td><td>Agentic AI Systems, Multi-Agent Workflows, Tool Calling, LangChain, LangGraph, RAG, Generative AI, LLMs, NLP, Prompt Engineering, Hugging Face</td></tr>
-                            <tr><td style="vertical-align:top;"><b>Cloud &amp; Networking</b></td><td>:</td><td>AWS (EC2, S3, IAM, VPC), Linux, TCP/IP, DNS, Firewalls, VPN, Load Balancing</td></tr>
-                            <tr><td style="vertical-align:top;"><b>Databases &amp; DevOps</b></td><td>:</td><td>MongoDB, MySQL, SQLite, Docker, CI/CD, Git, GitHub Actions, Postman</td></tr>
-                        </table>
-                    </div>
-
-                    <div style="margin-bottom:1rem;">
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">EDUCATION</h4>
-                        <div style="display:flex; justify-content:space-between; font-size:12px;">
-                            <div><b>NITRA Technical Campus, Ghaziabad (AKTU)</b><br/><i>Bachelor of Technology (B.Tech) in Computer Science and Engineering</i> <b>CGPA: 7.12</b></div>
-                            <div style="text-align:right;">Ghaziabad, UP, India<br/>Nov 2022 – June 2026</div>
-                        </div>
-                    </div>
-
-                    <div style="margin-bottom:1rem;">
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">EXPERIENCE</h4>
-                        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:4px;">
-                            <div><b>Python Developer Intern</b><br/><i>Druidot Consulting Private Limited</i></div>
-                            <div style="text-align:right;">Jan 2026 – Present (Currently Working)<br/><i>Remote – Chennai</i></div>
-                        </div>
-                        <ul style="margin:0; padding-left:18px; font-size:12px; line-height:1.5; color:#334155;">
-                            <li>Engineered <b>15+ RESTful APIs and microservices</b> in <b>Python and Flask</b> for production workflows.</li>
-                            <li>Integrated <b>GenAI, Agentic AI &amp; NLP pipelines</b>, cutting manual text-processing effort by <b>~40%</b>.</li>
-                            <li>Optimized <b>SQL/NoSQL queries</b> and validation, reducing API latency by <b>~25–30%</b>.</li>
-                            <li>Automated <b>30+ Postman API tests</b> and <b>CI/CD pipelines</b> via GitHub Actions, Vercel, and Render.</li>
-                        </ul>
-                    </div>
-
-                    <div style="margin-bottom:1rem;">
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">PROJECTS</h4>
-                        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:2px;">
-                            <div><b>NLPCRM – AI CRM Platform</b> <i>Python, Flask, NLP, Hugging Face, MongoDB, Docker</i></div>
-                            <div><a href="https://nlpcrm-1.onrender.com/" target="_blank" style="color:#1d4ed8;"><u>Live Demo</u></a> | <a href="https://github.com/Amanvarma2231/NLPCRM" target="_blank" style="color:#000;"><u>GitHub</u></a></div>
-                        </div>
-                        <ul style="margin:0 0 8px 0; padding-left:18px; font-size:12px; line-height:1.5; color:#334155;">
-                            <li>Architected an AI CRM backend with <b>12+ RESTful APIs</b> in Python &amp; Flask for automated lead routing.</li>
-                            <li>Integrated <b>Qwen 2.5 LLM</b> via prompt engineering, cutting lead extraction time by <b>~70%</b>.</li>
-                            <li>Built an <b>NLP query assistant</b> and sentiment scoring engine with <b>~85%+ intent accuracy</b>, containerized with Docker.</li>
-                        </ul>
-
-                        <div style="display:flex; justify-content:space-between; font-size:12px; margin-bottom:2px;">
-                            <div><b>Skill Development Platform</b> <i>React.js, JavaScript (ES6+), HTML5, CSS3, Git, Vercel</i></div>
-                            <div><a href="https://skill-development-eosin.vercel.app/" target="_blank" style="color:#1d4ed8;"><u>Live Demo</u></a> | <a href="https://github.com/Amanvarma2231/skill-development" target="_blank" style="color:#000;"><u>GitHub</u></a></div>
-                        </div>
-                        <ul style="margin:0; padding-left:18px; font-size:12px; line-height:1.5; color:#334155;">
-                            <li>Developed a responsive web platform using <b>15+ reusable React.js components</b> and structured <b>50+ interactive modules</b> across 8+ domains.</li>
-                            <li>Implemented client-side search, progress tracking, and bundle splitting for a <b>90+ Lighthouse score</b> with Vercel CI/CD.</li>
-                        </ul>
-                    </div>
-
-                    <div>
-                        <h4 style="font-size:12px; text-transform:uppercase; color:#1d4ed8; border-bottom:1px solid #1d4ed8; padding-bottom:2px; margin:0 0 6px 0;">CERTIFICATIONS &amp; PUBLICATION</h4>
-                        <p style="font-size:12px; margin:0; line-height:1.5; color:#334155;">
-                            • <b>Research Paper (NGAISL-2026)</b>: <i>Adaptive Residual-Energy Threshold LEACH for Performance &amp; Energy Efficiency</i><br/>
-                            • <b>Certifications</b>: Python Developer (Infosys Springboard) | Cloud ERP (SAP) | Complete Cyber Security (Udemy)
-                        </p>
-                    </div>
-                </div>
-
-                <!-- PDF Iframe embed below (lazy loaded on View Resume click - no auto download) -->
-                <div style="width:100%; max-width:820px; margin-top:1.5rem;">
-                    <iframe id="resume-pdf-iframe" data-src="/api/view-resume" class="resume-iframe" title="Aman Varma Resume PDF"></iframe>
-                </div>
+            <div class="modal-body">
+                <!-- Exact Uploaded PDF Resume Viewer (lazy loaded on View Resume click - no auto download) -->
+                <iframe id="resume-pdf-iframe" data-src="/api/view-resume" class="resume-iframe" title="Aman Varma Resume PDF"></iframe>
             </div>
         </div>
     </div>

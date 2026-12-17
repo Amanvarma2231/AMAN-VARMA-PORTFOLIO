@@ -74,8 +74,12 @@ function initResumeModal() {
     openBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
-            if (iframe && !iframe.getAttribute('src') && iframe.dataset.src) {
-                iframe.setAttribute('src', iframe.dataset.src);
+            if (iframe) {
+                const baseUrl = iframe.dataset.src || '/api/view-resume';
+                const currentSrc = iframe.getAttribute('src') || '';
+                if (!currentSrc) {
+                    iframe.setAttribute('src', `${baseUrl}?v=${Date.now()}#view=FitH`);
+                }
             }
             overlay.classList.add('active');
             document.body.style.overflow = 'hidden';

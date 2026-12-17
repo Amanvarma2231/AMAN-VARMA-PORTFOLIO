@@ -57,6 +57,12 @@ async def health_check():
 async def get_profile():
     return AMAN_PROFILE
 
+NO_CACHE_HEADERS = {
+    "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0",
+    "Pragma": "no-cache",
+    "Expires": "0",
+}
+
 @app.get("/api/view-resume")
 async def view_resume():
     resume_path = os.path.join(os.path.dirname(__file__), "frontend", "assets", "Aman_Varma_Resume.pdf")
@@ -65,7 +71,8 @@ async def view_resume():
             path=resume_path,
             filename="Aman_Varma_Resume.pdf",
             media_type="application/pdf",
-            content_disposition_type="inline"
+            content_disposition_type="inline",
+            headers=NO_CACHE_HEADERS,
         )
     raise HTTPException(status_code=404, detail="Resume file not found.")
 
@@ -77,7 +84,8 @@ async def download_resume():
             path=resume_path,
             filename="Aman_Varma_Resume.pdf",
             media_type="application/pdf",
-            content_disposition_type="attachment"
+            content_disposition_type="attachment",
+            headers=NO_CACHE_HEADERS,
         )
     raise HTTPException(status_code=404, detail="Resume file not found.")
 
