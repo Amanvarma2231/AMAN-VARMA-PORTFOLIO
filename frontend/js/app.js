@@ -10,7 +10,52 @@ document.addEventListener('DOMContentLoaded', () => {
     initFloatingWidget();
     initResumeModal();
     initCertModal();
+    initProjectFilters();
+    initScrollReveal();
 });
+
+/* 7. Interactive AI Project Filters */
+function initProjectFilters() {
+    const filterBtns = document.querySelectorAll('#project-filters .filter-btn');
+    const projectCards = document.querySelectorAll('#projects .project-card');
+    if (!filterBtns.length || !projectCards.length) return;
+
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const filter = btn.dataset.filter;
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            projectCards.forEach(card => {
+                const cats = (card.dataset.category || '').split(/\s+/);
+                if (filter === 'all' || cats.includes(filter)) {
+                    card.classList.remove('hidden-project');
+                } else {
+                    card.classList.add('hidden-project');
+                }
+            });
+        });
+    });
+}
+
+/* 8. Subtle Scroll Reveal Animation */
+function initScrollReveal() {
+    if (!('IntersectionObserver' in window)) return;
+    const targets = document.querySelectorAll('.project-card, .skill-category, .cert-card, .timeline-item');
+    const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('reveal-visible');
+                obs.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.08 });
+
+    targets.forEach(el => {
+        el.classList.add('reveal-ready');
+        observer.observe(el);
+    });
+}
 
 /* 5. Resume Viewer Modal */
 function initResumeModal() {

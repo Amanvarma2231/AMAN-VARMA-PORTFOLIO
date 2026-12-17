@@ -378,15 +378,23 @@
     <section class="section" id="projects">
         <div class="container">
             <div class="section-header">
-                <span class="section-subtitle">PORTFOLIO PROJECTS</span>
-                <h2 class="section-title">Featured Engineering Projects</h2>
+                <span class="section-subtitle">AI &amp; ENGINEERING SHOWCASE</span>
+                <h2 class="section-title">Featured AI &amp; Full-Stack Projects</h2>
+                <p class="section-desc">Explore how I architected LLMs, Agentic workflows, NLP scoring, MLOps tracking, and intelligent analytics across production applications.</p>
                 <div class="title-bar"></div>
+            </div>
+
+            <div class="project-filters" id="project-filters">
+                <button type="button" class="filter-btn active" data-filter="all"><i class="fa-solid fa-layer-group"></i> All Projects (6)</button>
+                <button type="button" class="filter-btn" data-filter="llm"><i class="fa-solid fa-robot"></i> LLM &amp; Agentic AI</button>
+                <button type="button" class="filter-btn" data-filter="nlp"><i class="fa-solid fa-brain"></i> NLP &amp; Speech AI</button>
+                <button type="button" class="filter-btn" data-filter="ml"><i class="fa-solid fa-chart-line"></i> ML &amp; Data AI</button>
             </div>
 
             <div class="projects-grid">
 
                 <!-- Project 1: NLPCRM -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="llm nlp">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-users-gear text-cyan"></i></div>
                         <div class="project-links">
@@ -394,28 +402,29 @@
                             <a href="https://github.com/Amanvarma2231/NLPCRM" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> LLM + Agentic NLP Engine</span>
                     <h3 class="project-title">NLPCRM – AI CRM Platform</h3>
-                    <p class="project-desc">
-                        AI CRM backend platform featuring 12+ RESTful APIs in Python &amp; Flask, Qwen 2.5 LLM extraction, and NLP intent scoring deployed with Docker and MongoDB.
-                    </p>
+                    <div class="project-ai-callout">
+                        <strong>AI Architecture:</strong> Integrated <b>Qwen 2.5 LLM (Hugging Face)</b> &amp; a natural-language CRM assistant for automated lead extraction (<b>~70% faster</b>) and intent scoring (<b>~85%+ accuracy</b>).
+                    </div>
                     <ul class="project-highlights">
-                        <li><i class="fa-solid fa-check text-cyan"></i> Architected 12+ RESTful APIs &amp; integrated Qwen 2.5 LLM, cutting lead extraction time by ~70%.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Built an NLP query assistant &amp; sentiment scoring engine with ~85%+ intent accuracy.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Containerized services with Docker &amp; MongoDB/SQLite, cutting deployment setup time by ~60%.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Architected 12+ RESTful APIs in Python &amp; Flask for automated lead routing &amp; email ingestion.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Built NLP sentiment analysis &amp; priority scoring to qualify incoming customer interactions.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Containerized with Docker, MongoDB &amp; SQLite, cutting deployment setup time by ~60%.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
                         <span>Flask</span>
-                        <span>NLP</span>
-                        <span>Hugging Face</span>
                         <span>Qwen 2.5 LLM</span>
+                        <span>Hugging Face</span>
+                        <span>NLP</span>
                         <span>MongoDB</span>
                         <span>Docker</span>
                     </div>
                 </div>
 
                 <!-- Project 2: Skill Development Platform -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="llm">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-graduation-cap text-purple"></i></div>
                         <div class="project-links">
@@ -423,27 +432,28 @@
                             <a href="https://github.com/Amanvarma2231/skill-development" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Adaptive AI Curriculum &amp; Search</span>
                     <h3 class="project-title">Skill Development Platform</h3>
-                    <p class="project-desc">
-                        Full-stack interactive learning web platform with 50+ structured technical modules, client-side search, progress tracking, and a 90+ Lighthouse score on Vercel.
-                    </p>
+                    <div class="project-ai-callout">
+                        <strong>AI &amp; Smart Discovery:</strong> Engineered intelligent client-side indexing and structured AI/ML, Python, SQL &amp; DSA mastery tracks across <b>50+ interactive modules</b>.
+                    </div>
                     <ul class="project-highlights">
                         <li><i class="fa-solid fa-check text-purple"></i> Built with 15+ reusable React.js components &amp; JavaScript (ES6+) across 8+ tech domains.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> Implemented client-side search, modular routing, and interactive progress tracking.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> Optimized bundle splitting &amp; lazy loading for a 90+ Lighthouse score with Vercel CI/CD.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Designed beginner-to-advanced learning paths with real-time progress analytics.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Optimized bundle splitting &amp; lazy loading for a 90+ Lighthouse score on Vercel CI/CD.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>React.js</span>
                         <span>JavaScript (ES6+)</span>
+                        <span>Smart Search</span>
                         <span>HTML5</span>
                         <span>CSS3</span>
-                        <span>Git</span>
                         <span>Vercel CI/CD</span>
                     </div>
                 </div>
 
                 <!-- Project 3: ContentDesk -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="nlp">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-newspaper text-cyan"></i></div>
                         <div class="project-links">
@@ -451,27 +461,28 @@
                             <a href="https://github.com/Amanvarma2231/Content-_Desk" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> NLP &amp; TF-IDF Semantic AI</span>
                     <h3 class="project-title">ContentDesk – AI Content &amp; SEO Platform</h3>
-                    <p class="project-desc">
-                        Enterprise content processing platform engineered with a unified Python/Flask backend, serving web and desktop channels with automated TF-IDF text duplication checking.
-                    </p>
+                    <div class="project-ai-callout">
+                        <strong>AI Engine:</strong> Automated <b>TF-IDF vectorization &amp; cosine near-duplicate detection</b> paired with an NLP SEO-scoring crawler for data-driven content audits.
+                    </div>
                     <ul class="project-highlights">
                         <li><i class="fa-solid fa-check text-cyan"></i> Engineered a shared Python/Flask backend serving web &amp; desktop application channels.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Built an SEO-scoring crawler &amp; TF-IDF near-duplicate detection algorithm.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Implemented 26 automated unit tests in GitHub Actions CI pipeline.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Built automated readability, keyword density, and duplicate-content detection pipelines.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Verified reliability with 26 automated unit tests in GitHub Actions CI pipeline.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
                         <span>Flask</span>
-                        <span>SQLite</span>
-                        <span>REST APIs</span>
-                        <span>GitHub Actions</span>
                         <span>TF-IDF</span>
+                        <span>NLP</span>
+                        <span>SQLite</span>
+                        <span>GitHub Actions</span>
                     </div>
                 </div>
 
                 <!-- Project 4: TrainIQ -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="ml">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-brain text-purple"></i></div>
                         <div class="project-links">
@@ -479,18 +490,20 @@
                             <a href="https://github.com/Amanvarma2231/TrainIQ" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> MLOps &amp; Training Intelligence</span>
                     <h3 class="project-title">TrainIQ – AI Training &amp; Analytics Platform</h3>
-                    <p class="project-desc">
-                        Intelligent AI model training tracking and evaluation platform that monitors machine learning model metrics, dataset iterations, and API inference performance.
-                    </p>
+                    <div class="project-ai-callout">
+                        <strong>AI Telemetry:</strong> Automated ML experiment tracking evaluating <b>training loss curves, model accuracy, dataset iterations</b>, and live REST inference readiness.
+                    </div>
                     <ul class="project-highlights">
-                        <li><i class="fa-solid fa-check text-purple"></i> Automated training pipeline tracking metrics, loss curves, and evaluation scores.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> REST API integration for real-time model deployment and status monitoring.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> Deployed on Render with continuous deployment integrations.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Built automated AI model evaluation pipelines comparing training runs and metrics.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Integrated REST API endpoints for real-time model status and deployment monitoring.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Deployed on Render with continuous delivery and health telemetry.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
                         <span>Machine Learning</span>
+                        <span>MLOps</span>
                         <span>REST APIs</span>
                         <span>Analytics</span>
                         <span>Render</span>
@@ -498,7 +511,7 @@
                 </div>
 
                 <!-- Project 5: Enterprise Data Warehouse -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="ml">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-database text-cyan"></i></div>
                         <div class="project-links">
@@ -506,14 +519,15 @@
                             <a href="https://github.com/Amanvarma2231/Enterprise-Data_Warehouse" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> AI-Ready ETL &amp; Data Pipeline</span>
                     <h3 class="project-title">Enterprise Data Warehouse System</h3>
-                    <p class="project-desc">
-                        Interactive enterprise data warehousing solution built with Streamlit and Python, featuring ETL pipelines, automated query optimizations, and data visualization dashboards.
-                    </p>
+                    <div class="project-ai-callout">
+                        <strong>Data &amp; AI Foundation:</strong> Engineered automated <b>Python ETL ingestion &amp; SQL optimization</b> pipelines transforming multi-source data into ML-ready analytical schemas.
+                    </div>
                     <ul class="project-highlights">
-                        <li><i class="fa-solid fa-check text-cyan"></i> Built automated ETL data ingestion pipelines connecting relational databases.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Designed interactive analytical dashboards with Streamlit visualization tools.</li>
-                        <li><i class="fa-solid fa-check text-cyan"></i> Optimized complex SQL queries for multi-dimensional data slicing.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Built automated ETL data ingestion and validation workflows across relational stores.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Designed interactive multi-dimensional analytics dashboards with Streamlit.</li>
+                        <li><i class="fa-solid fa-check text-cyan"></i> Tuned complex SQL aggregations for fast analytical slicing and reporting.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
@@ -525,7 +539,7 @@
                 </div>
 
                 <!-- Project 6: Voice Sentiment Analysis -->
-                <div class="glass-card project-card">
+                <div class="glass-card project-card" data-category="nlp ml">
                     <div class="project-header">
                         <div class="project-icon"><i class="fa-solid fa-microphone-lines text-purple"></i></div>
                         <div class="project-links">
@@ -533,14 +547,15 @@
                             <a href="https://github.com/Amanvarma2231/Voice-Sentiment12" target="_blank" class="icon-link" title="View GitHub Repo"><i class="fa-brands fa-github"></i> Source</a>
                         </div>
                     </div>
-                    <h3 class="project-title">Voice & Speech Sentiment Analysis</h3>
-                    <p class="project-desc">
-                        Audio processing and NLP AI system that analyzes voice recordings to classify emotional tone, speech sentiment polarity, and acoustics metrics.
-                    </p>
+                    <span class="project-ai-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Speech &amp; Acoustic Audio AI</span>
+                    <h3 class="project-title">Voice &amp; Speech Sentiment Analysis</h3>
+                    <div class="project-ai-callout">
+                        <strong>Speech AI Pipeline:</strong> Processes voice audio streams via <b>acoustic feature extraction &amp; speech-to-text NLP</b> to classify emotional tone and sentiment polarity in real time.
+                    </div>
                     <ul class="project-highlights">
-                        <li><i class="fa-solid fa-check text-purple"></i> Extracted acoustic features and audio sentiment indicators from speech input.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> Real-time speech-to-text sentiment evaluation model.</li>
-                        <li><i class="fa-solid fa-check text-purple"></i> Deployed web application hosted on Vercel cloud infrastructure.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Extracted pitch, energy, and acoustic indicators from spoken audio inputs.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Combined speech transcription with sentiment scoring models for live feedback.</li>
+                        <li><i class="fa-solid fa-check text-purple"></i> Deployed web interface on Vercel cloud infrastructure for instant testing.</li>
                     </ul>
                     <div class="project-tech-stack">
                         <span>Python</span>
