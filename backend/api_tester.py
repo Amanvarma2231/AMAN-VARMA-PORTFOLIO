@@ -33,7 +33,7 @@ NLPCRM_ENDPOINTS = [
         "sample_body": {
             "name": "Aman Varma",
             "email": "amangurauli@gmail.com",
-            "company": "Druidot Consulting Pvt. Ltd.",
+            "company": "Druidot Consulting Private Limited",
             "phone": "+91-6306572504",
             "tags": ["Python", "FastAPI", "GenAI"]
         },
@@ -46,7 +46,7 @@ NLPCRM_ENDPOINTS = [
             "data": {
                 "name": "Aman Varma",
                 "email": "amangurauli@gmail.com",
-                "company": "Druidot Consulting Pvt. Ltd.",
+                "company": "Druidot Consulting Private Limited",
                 "status": "New Lead"
             }
         }

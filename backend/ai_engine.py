@@ -5,43 +5,52 @@ from typing import List, Dict, Any
 # Aman Varma Knowledge Base for AI RAG Assistant
 AMAN_PROFILE = {
     "name": "Aman Varma",
-    "role": "Python Backend, Generative AI & NLP Engineer",
-    "location": "Ghaziabad, India",
+    "role": "Full Stack & Python AI/Backend Developer (Agentic AI & RAG)",
+    "location": "Noida, UP, India",
     "email": "amangurauli@gmail.com",
     "mobile": "+91-6306572504",
     "github": "https://github.com/Amanvarma2231",
     "linkedin": "https://www.linkedin.com/in/aman-v-697771345",
     "education": {
-        "degree": "B.Tech, Computer Science & Engineering",
-        "institution": "NITRA Technical Campus, AKTU",
+        "degree": "Bachelor of Technology (B.Tech) in Computer Science and Engineering",
+        "institution": "NITRA Technical Campus, Ghaziabad (AKTU)",
         "location": "Ghaziabad, UP, India",
         "cgpa": "7.12 / 10",
-        "duration": "May 2022 – June 2026"
+        "duration": "Nov 2022 – June 2026"
     },
     "experience": [
         {
-            "role": "Python Developer",
-            "company": "Druidot Consulting Pvt. Ltd.",
-            "period": "Jan 2026 – Present (1 Year | Currently Working | Chennai - Remote)",
+            "role": "Python Developer Intern",
+            "company": "Druidot Consulting Private Limited",
+            "period": "Jan 2026 – Present (1 Year | Currently Working | Remote – Chennai)",
             "highlights": [
-                "Engineered production Python backend services using FastAPI and Flask, designing modular RESTful APIs with Pydantic schema validation.",
-                "Built NLP text-processing, sentiment analysis, and TF-IDF extraction pipelines for automated classification and scoring.",
-                "Integrated Generative AI, LLMs, and RAG capabilities via Hugging Face and AI APIs with structured prompt engineering.",
-                "Managed MySQL and MongoDB data persistence, query optimization, and schema validation.",
-                "Automated API testing, debugging, and CI/CD pipelines using Postman, GitHub Actions, Docker, and Git."
+                "Engineered 15+ RESTful APIs and microservices in Python and Flask/FastAPI for production workflows.",
+                "Integrated GenAI, Agentic AI, and NLP pipelines, cutting manual text-processing effort by ~40%.",
+                "Optimized SQL/NoSQL queries and validation, reducing API latency by ~25–30%.",
+                "Automated 30+ Postman API tests and CI/CD pipelines via GitHub Actions, Docker, Vercel, and Render."
             ]
         }
     ],
     "projects": [
         {
-            "name": "NLPCRM – AI-Powered CRM Platform",
+            "name": "NLPCRM – AI CRM Platform",
             "repo": "https://github.com/Amanvarma2231/NLPCRM",
             "live": "https://nlpcrm-1.onrender.com/",
-            "tech": ["Python", "FastAPI", "Flask", "MySQL", "SQLite", "REST APIs", "JWT"],
+            "tech": ["Python", "Flask", "NLP", "Hugging Face", "Qwen 2.5 LLM", "MongoDB", "SQLite", "Docker"],
             "highlights": [
-                "Designed and developed 25+ RESTful API endpoints across contacts, NLP, email, and webhook modules.",
-                "Implemented MySQL & SQLite database persistence, JWT access control, rate limiting, and input validation.",
-                "Integrated NLP workflows for customer interaction analysis and automated email classification."
+                "Architected an AI CRM backend with 12+ RESTful APIs in Python & Flask for automated lead routing.",
+                "Integrated Qwen 2.5 LLM via prompt engineering, cutting lead extraction time by ~70%.",
+                "Built an NLP query assistant and sentiment scoring engine with ~85%+ intent accuracy, containerized with Docker (~60% setup reduction)."
+            ]
+        },
+        {
+            "name": "Skill Development Platform",
+            "repo": "https://github.com/Amanvarma2231/skill-development",
+            "live": "https://skill-development-eosin.vercel.app/",
+            "tech": ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3", "Git", "Vercel"],
+            "highlights": [
+                "Developed a responsive web platform using 15+ reusable React.js components and structured 50+ interactive modules across 8+ domains.",
+                "Implemented client-side search, progress tracking, and modular routing with a 90+ Lighthouse score on Vercel CI/CD."
             ]
         },
         {
@@ -76,16 +85,6 @@ AMAN_PROFILE = {
             ]
         },
         {
-            "name": "Skill Development Platform",
-            "repo": "https://github.com/Amanvarma2231/skill-development",
-            "live": "https://skill-development-eosin.vercel.app/",
-            "tech": ["JavaScript", "Full-Stack", "React / Next.js", "Vercel"],
-            "highlights": [
-                "Engineered skill assessment and tracking platform for interactive learning.",
-                "Deployed on Vercel with responsive micro-learning modules."
-            ]
-        },
-        {
             "name": "Voice Sentiment Analysis",
             "repo": "https://github.com/Amanvarma2231/Voice-Sentiment12",
             "live": "https://voice-sentiment12.vercel.app/",
@@ -98,12 +97,11 @@ AMAN_PROFILE = {
     ],
 
     "skills": {
-        "Languages": ["Python", "Java", "JavaScript", "C++", "SQL", "HTML5"],
-        "AI & ML": ["Artificial Intelligence", "Machine Learning", "Scikit-learn", "Hugging Face", "RAG", "NLP", "Generative AI", "Prompt Engineering", "LLMs"],
-        "Backend": ["React.js", "FastAPI", "Flask", "Django", "RESTful APIs", "Web Services"],
-        "API & Auth": ["REST API Design", "OpenAPI", "JWT", "HTTP", "Webhooks", "Rate Limiting"],
-        "Databases": ["MySQL", "MongoDB", "SQLite", "CRUD Operations"],
-        "DevOps & Tools": ["AWS (EC2, S3)", "Docker", "Postman", "Git", "GitHub", "GitLab", "CI/CD", "GitHub Actions", "Manual Testing", "Debugging"]
+        "Languages": ["Python", "JavaScript (ES6+)", "C++", "SQL", "Bash", "HTML5", "CSS3"],
+        "AI, GenAI & Agentic AI": ["Agentic AI Systems", "Multi-Agent Workflows", "Tool Calling", "LangChain", "LangGraph", "RAG", "Generative AI", "LLMs", "NLP", "Prompt Engineering", "Hugging Face", "Qwen 2.5", "Scikit-learn"],
+        "Frameworks & APIs": ["FastAPI", "Flask", "React.js", "RESTful APIs", "Microservices", "JWT"],
+        "Cloud & Networking": ["AWS (EC2, S3, IAM, VPC)", "Linux", "TCP/IP", "DNS", "Firewalls", "VPN", "Load Balancing"],
+        "Databases & DevOps": ["MongoDB", "MySQL", "SQLite", "Docker", "CI/CD", "Git", "GitHub Actions", "Postman"]
     },
     "publications": [
         "Presented 'Adaptive Residual-Energy Threshold LEACH for Performance & Energy Efficiency' at NGAISL-2026, HRIT University (Apr 2026)."
@@ -316,20 +314,20 @@ def chat_with_aman_ai(user_query: str) -> str:
     if any(k in q for k in ["who is", "who are you", "tell me about aman", "about", "bio", "summary"]):
         return (
             "👋 **Hello! I'm Aman Varma's AI Assistant.**\n\n"
-            "Aman Varma is a **Python Backend, Generative AI & NLP Engineer** (B.Tech CSE from NITRA Technical Campus, AKTU).\n\n"
-            "• **Current Role**: Python Developer at Druidot Consulting Pvt. Ltd. (Jan 2026 – Present | 1 Year, Currently Working, Chennai - Remote).\n"
-            "• **Core Expertise**: Python (FastAPI, Flask), REST APIs, Generative AI, NLP, LLM prompt engineering, MySQL, MongoDB, Docker, CI/CD.\n"
-            "• **Featured Projects**: `NLPCRM` (25+ API endpoints AI CRM) & `ContentDesk` (AI Content & SEO Platform).\n\n"
+            "Aman Varma is a **Full Stack & Python AI/Backend Developer** (B.Tech CSE from NITRA Technical Campus, Ghaziabad, AKTU).\n\n"
+            "• **Current Role**: Python Developer Intern at Druidot Consulting Private Limited (Jan 2026 – Present | 1 Year, Currently Working, Remote – Chennai).\n"
+            "• **Core Expertise**: Python (FastAPI, Flask), React.js, Agentic AI & Multi-Agent Workflows, RAG, LLMs, NLP, AWS (EC2, S3, IAM, VPC), Linux, Docker, MongoDB, MySQL, CI/CD.\n"
+            "• **Featured Projects**: `NLPCRM` (Qwen 2.5 LLM & NLP CRM) & `Skill Development Platform` (50+ React.js learning modules).\n\n"
             "How can I help you learn more about Aman's work or schedule an interview?"
         )
     
     if any(k in q for k in ["experience", "work", "job", "intern", "druidot"]):
         return (
             "💼 **Aman Varma's Experience**:\n\n"
-            "**Python Developer** @ *Druidot Consulting Pvt. Ltd.* (Jan 2026 – Present · 1 Year | Currently Working, Chennai - Remote)\n\n"
-            "• Engineered production Python backend services using **FastAPI** & **Flask** with modular RESTful APIs.\n"
-            "• Built **NLP, TF-IDF, Generative AI, and RAG** pipelines via Hugging Face & LLM APIs.\n"
-            "• Managed **MySQL & MongoDB** persistence, **Postman** API testing, **GitHub Actions CI/CD**, and **Docker** deployments."
+            "**Python Developer Intern** @ *Druidot Consulting Private Limited* (Jan 2026 – Present · 1 Year | Currently Working, Remote – Chennai)\n\n"
+            "• Engineered **15+ RESTful APIs and microservices** in **Python** and **Flask/FastAPI**.\n"
+            "• Integrated **GenAI, Agentic AI, and NLP pipelines**, cutting manual text-processing effort by **~40%**.\n"
+            "• Optimized **SQL/NoSQL queries**, reducing API latency by **~25–30%**, and automated **30+ Postman tests** & CI/CD via GitHub Actions, Vercel, and Render."
         )
 
     if any(k in q for k in ["project", "nlpcrm", "contentdesk", "trainiq", "warehouse", "skill", "voice", "apps", "build"]):
@@ -357,15 +355,14 @@ def chat_with_aman_ai(user_query: str) -> str:
             "   - Source Code: [GitHub Voice Sentiment](https://github.com/Amanvarma2231/Voice-Sentiment12)"
         )
 
-    if any(k in q for k in ["skill", "stack", "technology", "python", "fastapi", "ai", "llm", "nlp"]):
+    if any(k in q for k in ["skill", "stack", "technology", "python", "fastapi", "ai", "agentic", "llm", "nlp", "aws", "cloud"]):
         return (
             "🛠️ **Aman Varma's Technical Skills**:\n\n"
-            "• **Languages**: Python, Java, JavaScript, C++, SQL, HTML5\n"
-            "• **AI / ML / NLP**: Generative AI, LLMs, Prompt Engineering, NLP, TF-IDF, Sentiment Analysis, Speech AI\n"
-            "• **Backend**: FastAPI, Flask, Django, RESTful APIs, Web Services, Microservices\n"
-            "• **API & Auth**: JWT, OpenAPI / Swagger, Webhooks, Rate Limiting, HTTP\n"
-            "• **Databases**: MySQL, MongoDB, SQLite, Redis, Data Warehousing\n"
-            "• **DevOps & Tools**: Git, GitHub, Docker, CI/CD (GitHub Actions), Vercel, Render, Streamlit"
+            "• **Languages**: Python, JavaScript (ES6+), C++, SQL, Bash, HTML5, CSS3\n"
+            "• **AI, GenAI & Agentic AI**: Agentic AI Systems, Multi-Agent Workflows, Tool Calling, LangChain, LangGraph, RAG, Generative AI, LLMs, Prompt Engineering, Hugging Face (Qwen 2.5), NLP, Scikit-learn\n"
+            "• **Frameworks & APIs**: FastAPI, Flask, React.js, RESTful APIs, Microservices, JWT\n"
+            "• **Cloud & Networking**: AWS (EC2, S3, IAM, VPC), Linux, TCP/IP, DNS, Firewalls, VPN, Load Balancing\n"
+            "• **Databases & DevOps**: MongoDB, MySQL, SQLite, Docker, CI/CD, Git, GitHub Actions, Postman"
         )
 
     if any(k in q for k in ["contact", "email", "phone", "hire", "reach", "linkedin", "github"]):
@@ -373,7 +370,7 @@ def chat_with_aman_ai(user_query: str) -> str:
             "📬 **Contact Aman Varma**:\n\n"
             "• 📧 **Email**: [amangurauli@gmail.com](mailto:amangurauli@gmail.com)\n"
             "• 📱 **Phone**: +91-6306572504\n"
-            "• 📍 **Location**: Ghaziabad, UP, India\n"
+            "• 📍 **Location**: Noida, UP, India\n"
             "• 💼 **LinkedIn**: [linkedin.com/in/aman-v-697771345](https://www.linkedin.com/in/aman-v-697771345)\n"
             "• 🐙 **GitHub**: [github.com/Amanvarma2231](https://github.com/Amanvarma2231)\n\n"
             "Feel free to submit a message in the contact form below!"
@@ -383,10 +380,10 @@ def chat_with_aman_ai(user_query: str) -> str:
     if any(k in q for k in ["education", "college", "degree", "aktu", "nitra", "cgpa"]):
         return (
             "🎓 **Education & Academics**:\n\n"
-            "**B.Tech in Computer Science & Engineering**\n"
-            "• Institution: NITRA Technical Campus, AKTU (Ghaziabad, UP, India)\n"
-            "• CGPA: **7.12 / 10** (2022 – 2026)\n"
-            "• Publication: Presented research paper *'Adaptive Residual-Energy Threshold LEACH for Performance & Energy Efficiency'* at NGAISL-2026 (HRIT University)."
+            "**Bachelor of Technology (B.Tech) in Computer Science and Engineering**\n"
+            "• Institution: NITRA Technical Campus, Ghaziabad (AKTU)\n"
+            "• CGPA: **7.12 / 10** (Nov 2022 – June 2026)\n"
+            "• Publication: Research paper *'Adaptive Residual-Energy Threshold LEACH for Performance & Energy Efficiency'* at NGAISL-2026 (HRIT University)."
         )
 
     return (
